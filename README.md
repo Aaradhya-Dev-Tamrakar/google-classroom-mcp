@@ -1,5 +1,7 @@
 # Google Classroom Model Context Protocol (MCP) Server
 
+<img src="docs/logo.svg" alt="google-classroom-mcp logo" width="120">
+
 [![Ecosystem](https://img.shields.io/badge/Orchestration-Antigravity%20%2F%20Claude%20Fleet-7952b3)](https://github.com/Aaradhya-Dev-Tamrakar/brainstorm)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Runtime](https://img.shields.io/badge/Runtime-Node.js%20ESM-informational)](https://nodejs.org)
